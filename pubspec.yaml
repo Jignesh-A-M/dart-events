@@ -1,7 +1,16 @@
 name: events2
-version: 0.1.3
-author: cloudwebrtc <duanweiwei1982@gmail.com>
-description: Dart version of the event emitter.
+description: >
+  Vendored fork of cloudwebrtc/dart-events 1.0.0 — the published pub.dev
+  package declares `sdk: '>=2.12.0 <3.0.0'`, which blocks it from resolving
+  in a Dart 3 project even though the code itself works unmodified. Forked
+  as part of the mediasoup_client_flutter SFU port (see CallMateAI's
+  LESSONS.md) rather than depending on the stale pub.dev version.
+version: 1.0.0
 homepage: https://github.com/cloudwebrtc/dart-events
+publish_to: 'none'
+
 environment:
-  sdk: '<3.0.0'
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.9.3
